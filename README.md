@@ -1,25 +1,35 @@
-# Timofei Monarkhovich
+![Timofei Monarkhovich — ML, software engineering and algorithms](assets/header.svg)
 
-**Machine Learning · Software Engineering · Algorithms**
+<p align="center">
+  <a href="https://t.me/TimofeiM"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40TimofeiM-42675C?style=flat-square&amp;logo=telegram&amp;logoColor=white"></a>
+  <img alt="BSU FAMCS" src="https://img.shields.io/badge/BSU-FAMCS-82735C?style=flat-square">
+  <img alt="ICPC" src="https://img.shields.io/badge/ICPC-Semifinalist-42675C?style=flat-square">
+</p>
 
-Informatics student at Belarusian State University (FAMCS), with a background in competitive programming. Currently exploring medical computer vision and the engineering of reliable ML systems.
+## About
 
-### Selected projects
+I'm an Informatics student at Belarusian State University, working at the intersection of **machine learning, algorithms and software engineering**. My current interests include medical computer vision, model evaluation, search algorithms and ML infrastructure.
+
+## Projects
+
+### Research & development
 
 | Project | Focus |
-| :--- | :--- |
-| **Echo Assistant** | Research prototype for cardiac chamber segmentation and echocardiography analysis. |
-| **[FluxServe](https://github.com/timspam556-debug/FluxServe)** | Model serving and ML infrastructure — in development. |
-| **Reinforcement Learning** | Experiments with Monte Carlo Tree Search and self-play. |
-| **[Notification Service](https://github.com/timspam556-debug/Notification-Service)** | Backend engineering project. |
+|:--|:--|
+| **Echo Assistant** · Private | Echocardiography analysis and cardiac chamber segmentation. |
+| **Reinforcement learning experiments** | Monte Carlo Tree Search and self-play. |
 
-### Technical background
+### Open repositories
 
-- **ML & research:** Python, PyTorch, computer vision, model evaluation.
-- **Engineering:** C++, C#, .NET, SQL, Git.
-- **Competitive programming:** ICPC semifinalist, Codeforces (1800+ level).
+- **[FluxServe](https://github.com/timspam556-debug/FluxServe)** — ML model serving infrastructure (in development).
+- **[Notification Service](https://github.com/timspam556-debug/Notification-Service)** — backend engineering project.
 
-### Contact
+## Technical toolkit
 
-[Telegram · @TimofeiM](https://t.me/TimofeiM)
+![Python](https://img.shields.io/badge/Python-42675C?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-42675C?style=flat-square&logo=pytorch&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-42675C?style=flat-square&logo=cplusplus&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-42675C?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-42675C?style=flat-square&logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-42675C?style=flat-square) ![Git](https://img.shields.io/badge/Git-42675C?style=flat-square&logo=git&logoColor=white)
 
+**Competitive programming:** ICPC semifinalist · Codeforces ~1800 level.
+
+---
+
+<sub>Open to ML engineering internships and interesting technical projects. · <a href="https://t.me/TimofeiM">Get in touch</a></sub>
