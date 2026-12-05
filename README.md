@@ -17,6 +17,7 @@ I'm an Informatics student at Belarusian State University, working at the inters
 | **[SelfPlay Lab](https://github.com/timspam556-debug/SelfPlay-Lab)** | Reinforcement learning with PUCT, self-play and batched PyTorch inference; native C++ search engine. |
 | **[FluxServe](https://github.com/timspam556-debug/FluxServe)** | CPU inference serving, latency-aware microbatch scheduling, C++20 and Python. |
 | **[Fraud Detection System](https://github.com/timspam556-debug/Fraud-Detection-System)** | End-to-end fraud risk scoring: 284K real transactions, chronological CatBoost evaluation, SHAP, MLflow, Docker and REST inference. |
+| **[Semantic Search Engine](https://github.com/timspam556-debug/Semantic-Search-Engine)** | Hybrid retrieval with BM25, MiniLM, FAISS and learning to rank; evaluated on BEIR SciFact (NDCG@10: 0.711). |
 | **[Film Recommend](https://github.com/timspam556-debug/Film_Recomend)** | MovieLens recommendations, clustering and collaborative preference graphs. |
 | **[Notification Service](https://github.com/timspam556-debug/Notification-Service)** | Backend engineering project. |
 
