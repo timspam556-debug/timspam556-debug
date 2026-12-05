@@ -25,7 +25,7 @@ I'm an Informatics student at Belarusian State University, focused on **machine 
 
 ![Python](https://img.shields.io/badge/Python-42675C?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-42675C?style=flat-square&logo=pytorch&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-42675C?style=flat-square&logo=cplusplus&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-42675C?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-42675C?style=flat-square&logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-42675C?style=flat-square) ![Git](https://img.shields.io/badge/Git-42675C?style=flat-square&logo=git&logoColor=white)
 
-**Competitive programming:** ICPC semifinalist · Codeforces ~1800 rating.
+**Competitive programming:** ICPC semifinalist · Codeforces ~1800 level.
 
 Project reports distinguish measured results from exploratory findings; the repositories include reproduction instructions and limitations.
 
