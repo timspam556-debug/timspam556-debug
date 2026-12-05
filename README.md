@@ -12,17 +12,12 @@ I'm an Informatics student at Belarusian State University, working at the inters
 
 ## Projects
 
-### Research & development
-
 | Project | Focus |
 |:--|:--|
-| **Echo Assistant** · Private | Echocardiography analysis and cardiac chamber segmentation. |
-| **Reinforcement learning experiments** | Monte Carlo Tree Search and self-play. |
-
-### Open repositories
-
-- **[FluxServe](https://github.com/timspam556-debug/FluxServe)** — ML model serving infrastructure (in development).
-- **[Notification Service](https://github.com/timspam556-debug/Notification-Service)** — backend engineering project.
+| **[SelfPlay Lab](https://github.com/timspam556-debug/SelfPlay-Lab)** | Reinforcement learning with PUCT, self-play and batched PyTorch inference; native C++ search engine. |
+| **[FluxServe](https://github.com/timspam556-debug/FluxServe)** | CPU inference serving, latency-aware microbatch scheduling, C++20 and Python. |
+| **[Film Recommend](https://github.com/timspam556-debug/Film_Recomend)** | MovieLens recommendations, clustering and collaborative preference graphs. |
+| **[Notification Service](https://github.com/timspam556-debug/Notification-Service)** | Backend engineering project. |
 
 ## Technical toolkit
 
