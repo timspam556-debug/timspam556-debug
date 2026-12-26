@@ -1,1 +1,19 @@
-<svg role="img" aria-labelledby="name-title" xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250"><title id="name-title">Timofei Monarhovich — ML systems and C++ engineering</title><defs><linearGradient id="bg"><stop stop-color="#182d2b"/><stop offset="1" stop-color="#243e38"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c5d4c5" opacity=".10"/></pattern></defs><rect width="1000" height="250" rx="16" fill="url(#bg)"/><rect width="1000" height="250" rx="16" fill="url(#grid)"/><g fill="none" stroke="#b9cbb3" opacity=".65" stroke-width="1.5"><path d="M716 120L782 60L866 102L940 49M716 120L790 183L866 102L939 190M782 60L790 183M866 102L940 49M790 183L939 190"/><circle cx="716" cy="120" r="8" fill="#d6b17c"/><circle cx="782" cy="60" r="5"/><circle cx="790" cy="183" r="7"/><circle cx="866" cy="102" r="9" fill="#adc5ac"/><circle cx="940" cy="49" r="5"/><circle cx="939" cy="190" r="6"/></g><rect x="45" y="43" width="35" height="3" fill="#d6b17c"/><g font-family="Arial, Helvetica, sans-serif"><text x="45" y="70" font-size="14" letter-spacing="3" fill="#c2d1c0">ML SYSTEMS / C++ ENGINEERING</text><text x="45" y="132" font-weight="700" font-size="42" fill="#f6f1e5">Timofei Monarhovich</text><text x="47" y="172" font-size="19" fill="#d1dcd1">Computer vision · Algorithms · Reliable systems</text><text x="47" y="211" font-size="13" letter-spacing="1.4" fill="#d6b17c">BSU FAMCS</text></g></svg>
+<svg role="img" aria-labelledby="hero-title" xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
+  <title id="hero-title">Timofei Monarhovich — ML systems and C++ engineering</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142927"/><stop offset="1" stop-color="#29473d"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c5d4c5" opacity=".07"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="188" rx="13" fill="url(#bg)" stroke="#42675c" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="188" rx="13" fill="url(#grid)"/>
+  <path d="M45 32h42" stroke="#d6b17c" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="45" y="62" fill="#b9cbb3" font-size="20" letter-spacing="1.7">ML SYSTEMS / C++ ENGINEERING</text>
+    <text x="42" y="119" fill="#f6f1e5" font-size="51" font-weight="700">Timofei Monarhovich</text>
+    <text x="46" y="154" fill="#c7d6ca" font-size="23">Algorithms · Reliable software · Machine learning</text>
+  </g>
+  <g fill="none" stroke="#9dbbab" stroke-width="1.5" opacity=".7">
+    <path d="M759 93L810 46L878 78L943 35M759 93L820 148L878 78L944 145M810 46L820 148M878 78L943 35M820 148L944 145"/>
+    <circle cx="759" cy="93" r="6" fill="#d6b17c" stroke="#d6b17c"/><circle cx="810" cy="46" r="5"/><circle cx="820" cy="148" r="6"/><circle cx="878" cy="78" r="8" fill="#adc5ac" stroke="#adc5ac"/><circle cx="943" cy="35" r="5"/><circle cx="944" cy="145" r="5"/>
+  </g>
+</svg>
