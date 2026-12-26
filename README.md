@@ -1,8 +1,8 @@
 ![Timofei Monarhovich — ML systems and C++ engineering](assets/header.svg)
 
-Informatics student at Belarusian State University (FAMCS), focused on ML systems, algorithms and reliable software.
+### Informatics student · Belarusian State University (FAMCS)
 
-[**Telegram →**](https://t.me/TimofeiM) · ICPC Northern Eurasia Finals 2026 — Diploma (team)
+**ICPC Northern Eurasia Finals 2026 — Diploma (team)** · [**Telegram →**](https://t.me/TimofeiM)
 
 ## Selected engineering work
 
@@ -26,22 +26,22 @@ Educational transaction engine: atomic transfers, stable request IDs, checksumme
 
 #### <img src="assets/echo.svg" width="24" alt=""> [Echo Assistant](https://github.com/timspam556-debug/Echo-Assistant)
 
-Echocardiography segmentation research and interactive mask review. Not a diagnostic tool.<br>
+**Human-in-the-loop segmentation:** interactive mask correction, temporal review and checked export. Research prototype, not a diagnostic tool.<br>
 [Synthetic GUI demo](https://github.com/timspam556-debug/Echo-Assistant/blob/main/docs/demo/synthetic-gui-workflow.png) · [Research weights](https://github.com/timspam556-debug/Echo-Assistant/blob/main/models/README.md)
 
 #### <img src="assets/fraud.svg" width="24" alt=""> [Fraud Detection System](https://github.com/timspam556-debug/Fraud-Detection-System)
 
-Transaction risk scoring and cost-sensitive decisions.<br>
-[Rolling evaluation](https://github.com/timspam556-debug/Fraud-Detection-System/blob/main/results/rolling.json) · [Earlier experiment](https://github.com/timspam556-debug/Fraud-Detection-System/blob/main/results/tuned.json)
+**Time-aware, cost-sensitive decisions:** three retrospective chronological test windows with separate calibration, threshold selection and manual-review capacity.<br>
+[Rolling validation report](https://github.com/timspam556-debug/Fraud-Detection-System/blob/main/docs/retrospective-validation.md) · [Experiment provenance](https://github.com/timspam556-debug/Fraud-Detection-System/blob/main/docs/experiment-provenance.md)
 
 #### <img src="assets/flux.svg" width="24" alt=""> [FluxServe](https://github.com/timspam556-debug/FluxServe)
 
-CPU inference serving and latency-aware batching in C++20 and Python.<br>
-[Benchmark pilot](https://github.com/timspam556-debug/FluxServe/blob/main/results/pilot-new/summary.csv)
+**Overload-aware batching:** 1.12 million attempted requests across 112 measured CPU benchmark scenario runs, with rejection rates and successful-request tail latency reported separately.<br>
+[Tail-latency experiment](https://github.com/timspam556-debug/FluxServe/blob/main/docs/tail-benchmark.md) · [ONNX adapter validation](https://github.com/timspam556-debug/FluxServe/blob/main/docs/onnx-digits.md)
 
 #### <img src="assets/search.svg" width="24" alt=""> [Semantic Search Engine](https://github.com/timspam556-debug/Semantic-Search-Engine)
 
-BM25, dense retrieval and learning to rank.<br>
+**Matched-pool reranking:** NDCG@10 0.692 → 0.712 on 298 retrospective SciFact queries, with paired bootstrap and overlap audit.<br>
 [Clean SciFact evaluation](https://github.com/timspam556-debug/Semantic-Search-Engine/blob/main/docs/scifact-neural-clean.md)
 
 ## Technical stack
