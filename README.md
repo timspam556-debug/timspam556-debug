@@ -1,10 +1,13 @@
-# Timofei Monarhovich
+![Timofei Monarhovich — ML systems and C++ engineering](assets/header.svg)
 
-**ML systems & C++ engineering**
+<p align="center">
+  <a href="https://t.me/TimofeiM"><img alt="Telegram — @TimofeiM" src="https://img.shields.io/badge/Telegram-%40TimofeiM-42675C?style=flat-square&amp;logo=telegram&amp;logoColor=white"></a>
+  <img alt="BSU FAMCS" src="https://img.shields.io/badge/BSU-FAMCS-82735C?style=flat-square">
+</p>
+
+## About
 
 Informatics student at Belarusian State University (FAMCS). Focused on machine learning, reliable systems, algorithms and reproducible evaluation.
-
-**Contact:** [Telegram](https://t.me/TimofeiM)
 
 **Competitive programming:** ICPC Northern Eurasia Finals 2026 — Diploma (team).
 
@@ -19,6 +22,6 @@ Informatics student at Belarusian State University (FAMCS). Focused on machine l
 
 ## Technologies used across these projects
 
-C++ | Python | PyTorch | scikit-learn | SQL | Git | CMake | Docker
+![C++](https://img.shields.io/badge/C%2B%2B-42675C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-42675C?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-42675C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-42675C?style=flat-square&logo=scikitlearn&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-42675C?style=flat-square) ![Git](https://img.shields.io/badge/Git-42675C?style=flat-square&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-42675C?style=flat-square&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-42675C?style=flat-square&logo=docker&logoColor=white)
 
 Open to ML engineering and C++ development opportunities.
