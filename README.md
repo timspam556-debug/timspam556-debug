@@ -8,17 +8,17 @@
 
 ## About
 
-I'm an Informatics student at Belarusian State University, focused on **machine learning, algorithms and ML systems**. I explore model evaluation, efficient inference and search, with an emphasis on reproducible experiments and explicit limitations.
+I'm an Informatics student at Belarusian State University, focused on **machine learning, algorithms and ML systems**. My projects cover computer vision, reinforcement learning, efficient inference and retrieval, with an emphasis on reproducible experiments and explicit limitations.
 
 ## Selected projects
 
 | Project | Focus |
 |:--|:--|
+| **[Echo Assistant](https://github.com/timspam556-debug/Echo-Assistant)** | Computer vision research workbench for echocardiography: U-Net, ConvLSTM and 3D U-Net segmentation, interactive mask correction, temporal analysis and export. 132 automated tests. |
 | **[SelfPlay Lab](https://github.com/timspam556-debug/SelfPlay-Lab)** | Reinforcement learning with PUCT, self-play and batched PyTorch inference; native C++ search engine. |
 | **[FluxServe](https://github.com/timspam556-debug/FluxServe)** | CPU inference serving, latency-aware microbatch scheduling, C++20 and Python. |
 | **[Fraud Detection System](https://github.com/timspam556-debug/Fraud-Detection-System)** | Transaction risk scoring on 284K anonymized transactions; chronological evaluation, SHAP, MLflow and Docker. |
 | **[Semantic Search Engine](https://github.com/timspam556-debug/Semantic-Search-Engine)** | Hybrid retrieval with BM25, MiniLM, FAISS and learning to rank; evaluated on BEIR SciFact (NDCG@10: 0.711). |
-| **[Film Recommend](https://github.com/timspam556-debug/Film_Recomend)** | MovieLens catalogue exploration, collaborative graphs and temporal recommendation evaluation. |
 | **[Notification Service](https://github.com/timspam556-debug/Notification-Service)** | Asynchronous email delivery in .NET with PostgreSQL outbox, RabbitMQ, idempotency, retries and Docker Compose. |
 
 ## Technical toolkit
