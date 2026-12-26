@@ -1,7 +1,8 @@
 ![Timofei Monarhovich — ML systems and C++ engineering](assets/header.svg)
 
 <h3>Informatics student · Belarusian State University (FAMCS)<br>
-ICPC Northern Eurasia Finals 2026 — Diploma (team) · <a href="https://t.me/TimofeiM">Telegram</a></h3>
+ICPC Northern Eurasia Finals 2026 — Diploma (team)<br>
+<a href="https://t.me/TimofeiM"><img src="assets/telegram.svg" width="124" height="32" alt="Telegram"></a> <a href="mailto:timspam556@gmail.com"><img src="assets/gmail.svg" width="100" height="32" alt="Gmail"></a></h3>
 
 ## Selected engineering work
 
