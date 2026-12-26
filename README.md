@@ -1,34 +1,24 @@
-![Timofei Monarkhovich — ML, software engineering and algorithms](assets/header.svg)
+# Timofei Monarhovich
 
-<p align="center">
-  <a href="https://t.me/TimofeiM"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-%40TimofeiM-42675C?style=flat-square&amp;logo=telegram&amp;logoColor=white"></a>
-  <img alt="BSU FAMCS" src="https://img.shields.io/badge/BSU-FAMCS-82735C?style=flat-square">
-  <img alt="ICPC" src="https://img.shields.io/badge/ICPC-Semifinalist-42675C?style=flat-square">
-</p>
+**ML systems & C++ engineering**
 
-## About
+Informatics student at Belarusian State University (FAMCS). Focused on machine learning, reliable systems, algorithms and reproducible evaluation.
 
-I'm an Informatics student at Belarusian State University, focused on **machine learning, algorithms and ML systems**. My projects cover computer vision, reinforcement learning, efficient inference and retrieval, with an emphasis on reproducible experiments and explicit limitations.
+**Contact:** [Telegram](https://t.me/TimofeiM)
 
-## Selected projects
+**Competitive programming:** ICPC Northern Eurasia Finals 2026 — Diploma (team).
 
-| Project | Focus |
-|:--|:--|
-| **[Echo Assistant](https://github.com/timspam556-debug/Echo-Assistant)** | Computer vision research workbench for echocardiography: U-Net, ConvLSTM and 3D U-Net segmentation, interactive mask correction, temporal analysis and export. 132 automated tests. |
-| **[SelfPlay Lab](https://github.com/timspam556-debug/SelfPlay-Lab)** | Reinforcement learning with PUCT, self-play and batched PyTorch inference; native C++ search engine. |
-| **[FluxServe](https://github.com/timspam556-debug/FluxServe)** | CPU inference serving, latency-aware microbatch scheduling, C++20 and Python. |
-| **[Fraud Detection System](https://github.com/timspam556-debug/Fraud-Detection-System)** | Transaction risk scoring on 284K anonymized transactions; chronological evaluation, SHAP, MLflow and Docker. |
-| **[Semantic Search Engine](https://github.com/timspam556-debug/Semantic-Search-Engine)** | Hybrid retrieval with BM25, MiniLM, FAISS and learning to rank; evaluated on BEIR SciFact (NDCG@10: 0.711). |
-| **[Notification Service](https://github.com/timspam556-debug/Notification-Service)** | Asynchronous email delivery in .NET with PostgreSQL outbox, RabbitMQ, idempotency, retries and Docker Compose. |
+## Featured projects
 
-## Technical toolkit
+- **[SelfPlay Lab](https://github.com/timspam556-debug/SelfPlay-Lab)** - search-guided reinforcement learning with batched PyTorch inference and a native C++17 PUCT engine. [CPU experiments and limitations](https://github.com/timspam556-debug/SelfPlay-Lab/blob/main/experiments/windows_cpu/README.md).
+- **[LedgerForge](https://github.com/timspam556-debug/LedgerForge)** - C++20 educational transaction engine: atomic transfers, stable request IDs, checksummed WAL and crash recovery. [Benchmark methodology and raw evidence](https://github.com/timspam556-debug/LedgerForge/blob/main/benchmarks/README.md) | [Linux and Windows CI](https://github.com/timspam556-debug/LedgerForge/actions/runs/51970667423).
+- **[Echo Assistant](https://github.com/timspam556-debug/Echo-Assistant)** - echocardiography research workbench with segmentation, interactive mask correction and temporal review. [Research inference weights](https://github.com/timspam556-debug/Echo-Assistant/blob/main/models/README.md). Not a diagnostic tool.
+- **[Fraud Detection System](https://github.com/timspam556-debug/Fraud-Detection-System)** - experimental transaction risk scoring, chronological evaluation and cost-sensitive decisions. [Published experiment](https://github.com/timspam556-debug/Fraud-Detection-System/blob/main/results/tuned.json).
+- **[FluxServe](https://github.com/timspam556-debug/FluxServe)** - CPU inference serving and latency-aware batching in C++20 and Python; see the linked benchmark results and limitations in its README.
+- **[Semantic Search Engine](https://github.com/timspam556-debug/Semantic-Search-Engine)** - experimental retrieval with BM25, dense embeddings, hybrid ranking and learning to rank; see the benchmark results in its README.
 
-![Python](https://img.shields.io/badge/Python-42675C?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-42675C?style=flat-square&logo=pytorch&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-42675C?style=flat-square&logo=cplusplus&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-42675C?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-42675C?style=flat-square&logo=dotnet&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-42675C?style=flat-square) ![Git](https://img.shields.io/badge/Git-42675C?style=flat-square&logo=git&logoColor=white)
+## Technologies used across these projects
 
-**Competitive programming:** ICPC semifinalist.
+C++ | Python | PyTorch | scikit-learn | SQL | Git | CMake | Docker
 
-Project reports distinguish measured results from exploratory findings; the repositories include reproduction instructions and limitations.
-
----
-
-<sub>Open to ML engineering internships and interesting technical projects. · <a href="https://t.me/TimofeiM">Get in touch</a></sub>
+Open to ML engineering and C++ development opportunities.
